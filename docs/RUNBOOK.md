@@ -147,6 +147,7 @@ torchrun --standalone --nproc_per_node=8 scripts/train_ipa.py \
 
 | 现象 | 判断 | 动作 |
 | --- | --- | --- |
+| **`[scales] mean` 不增长** | **注入门控没在学（本次实测 0.0020）** | **停，把初始 scale 提到 0.1~0.3** |
 | loss 连续 500 步 > 0.30 | 发散 | 停，检查 lr / 数据 |
 | loss 出现 NaN | 数值问题 | 停，降 lr 到 1e-4，检查 bf16 |
 | 步速 < 预期 50% | 数据 I/O 瓶颈 | 减少 `--num-workers`，检查 inode/磁盘 |

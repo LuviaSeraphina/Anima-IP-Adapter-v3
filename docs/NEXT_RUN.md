@@ -49,6 +49,22 @@ for i, e in enumerate(emb):
 
 ---
 
+## 第 0.5 步：先把注入门控修好（2026-12-08 的负面结果）
+
+本次 5,360 步训练后 `ip_scales` 均值只有 **0.0020**（初始化 0.01），
+注入只占注意力输出的 0.2%，评测 delta = −0.023 —— **模型学会了忽略参考图**。
+
+开跑前必须改：
+
+```python
+# scripts/train_ipa.py 里 IPAdapterSigLIP 的初始化
+nn.Parameter(torch.full((1,), 0.01))     # → 改成 0.1 ~ 0.3
+```
+
+并把 `ip_scale_params` 的学习率从 `lr * 10` 改为 `lr * 50`（或单独设 1e-2）。
+训练中**必须**盯日志里的 `[scales] min/max/mean`：**mean 不涨就立刻停**，
+这说明注入没在学，继续烧步数没有意义。
+
 ## 第 1 步：Stage 2（512px，主力）
 
 ```bash

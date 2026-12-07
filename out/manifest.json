@@ -1,0 +1,157 @@
+{
+  "generated_at": "2026-12-08T05:40:43",
+  "checkpoints": [
+    {
+      "run": "dp1",
+      "step": 500,
+      "path": "out/dp1/ipa_step500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T02:43:05",
+      "sha256": "95592038e15ee22884d2369e22186088b30e6af3bf190fb62220a114662fdf12"
+    },
+    {
+      "run": "dp1",
+      "step": 1000,
+      "path": "out/dp1/ipa_step1000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T02:52:29",
+      "sha256": "10d998546429a6db362654713d6e9f806391080b7bdd39e0ba95df1323c8e117"
+    },
+    {
+      "run": "dp1",
+      "step": 1500,
+      "path": "out/dp1/ipa_step1500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T03:01:57",
+      "sha256": "39479d9695b6951160f398d1d3a698a0ed58e3a26714c5edd9e3ba68b37d36b2"
+    },
+    {
+      "run": "dp1",
+      "step": 2000,
+      "path": "out/dp1/ipa_step2000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T03:11:28",
+      "sha256": "9e780e98034f0fff47bbc0b52e4979120756ecf1a6195b3f535d7d21e0c51c61"
+    },
+    {
+      "run": "dp1",
+      "step": 2500,
+      "path": "out/dp1/ipa_step2500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T03:21:07",
+      "sha256": "e4c770483f324039644594a9838aa6d602c8cde9fc06158065b7c4234c016405"
+    },
+    {
+      "run": "dp3",
+      "step": 500,
+      "path": "out/dp3/ipa_step500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T03:41:48",
+      "sha256": "f8465fb5508f5a317bf7f11ad81c44d2a48a501cce6f0f704a635622c928d77e"
+    },
+    {
+      "run": "dp3",
+      "step": 1000,
+      "path": "out/dp3/ipa_step1000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T03:53:48",
+      "sha256": "c23f83c29844fb4a1fd9b793e22320b8e6e05d1a572be0c9c21e1362290c57e7"
+    },
+    {
+      "run": "dp3",
+      "step": 1500,
+      "path": "out/dp3/ipa_step1500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T04:05:51",
+      "sha256": "ba419b8c314f94bbe58e1b78440fbd806040aac6d94d8c2d3a26b3cb25f98f3a"
+    },
+    {
+      "run": "dp3",
+      "step": 2000,
+      "path": "out/dp3/ipa_step2000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T04:18:27",
+      "sha256": "09e220020955e33e6165cc3b95c9007f23a6e8da673b8661d8cf97807a69767e"
+    },
+    {
+      "run": "dp3",
+      "step": 2500,
+      "path": "out/dp3/ipa_step2500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T04:30:22",
+      "sha256": "a1b4863dee3cb71acfea8175dbd5df24abc8358972e13c151574c6f32e76fc51"
+    },
+    {
+      "run": "dp3",
+      "step": 3000,
+      "path": "out/dp3/ipa_step3000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T04:42:26",
+      "sha256": "cf8fbb4b86385cb37276d8b2d2767c24f71ad8fd54ecf2816bf9ce0b64dda5c4"
+    },
+    {
+      "run": "dp3",
+      "step": 3500,
+      "path": "out/dp3/ipa_step3500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T04:54:26",
+      "sha256": "884f1e08a5e4aaebb346a9f3aab32ef0a21bd24ca5dffc5f785fc7bc2a0fecac"
+    },
+    {
+      "run": "dp3",
+      "step": 4000,
+      "path": "out/dp3/ipa_step4000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T05:06:22",
+      "sha256": "95fc96198b290ca2c5633d5e82ebe6a2c01b16dc50bd87aa4f8eb9b0e7d7ef43"
+    },
+    {
+      "run": "dp3",
+      "step": 4500,
+      "path": "out/dp3/ipa_step4500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T05:18:29",
+      "sha256": "673e23d3a85718555843395d0552a338655914b074d2c14fbdd1069c771b0190"
+    },
+    {
+      "run": "dp3",
+      "step": 5000,
+      "path": "out/dp3/ipa_step5000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T05:30:23",
+      "sha256": "84bdc3994e8cf0a62f4b9b6934928ca050a0d7a31e8f5191d1e3712fb25f7b6c"
+    },
+    {
+      "run": "run1",
+      "step": 500,
+      "path": "out/run1/ipa_step500.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T02:11:24",
+      "sha256": "2e92cd64f1c28cc7b0d3e38eacf76a37bd813efff58d3c9fd6e01552bcadf331"
+    },
+    {
+      "run": "run1",
+      "step": 1000,
+      "path": "out/run1/ipa_step1000.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T02:29:02",
+      "sha256": "223c9cea1a6921131377df1393d014a5b8cf813d96b853a6668dd29016da6928"
+    },
+    {
+      "run": "smoke",
+      "step": 10,
+      "path": "out/smoke/ipa_step10.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T01:52:34",
+      "sha256": "19362616f748824dfa7f1781f8c10cce59830d8cae0ce88cf662e086dc1b16d7"
+    },
+    {
+      "run": "smoke",
+      "step": 20,
+      "path": "out/smoke/ipa_step20.safetensors",
+      "bytes": 690681552,
+      "mtime": "2026-12-08T01:53:11",
+      "sha256": "f4c4476dc092c74a4951986ea30bf11bd62f7e0a38f55001e477bdfe7ec55da7"
+    }
+  ]
+}

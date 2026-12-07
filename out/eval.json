@@ -1,0 +1,56 @@
+{
+  "ipa": 0.5990694761276245,
+  "noipa": 0.6224005967378616,
+  "rows": [
+    {
+      "ref": "4281543",
+      "prompt_idx": "0",
+      "cond": "ipa",
+      "cos": 0.6049186587333679
+    },
+    {
+      "ref": "4281543",
+      "prompt_idx": "1",
+      "cond": "ipa",
+      "cos": 0.6222103834152222
+    },
+    {
+      "ref": "4281543",
+      "prompt_idx": "0",
+      "cond": "noipa",
+      "cos": 0.6175086498260498
+    },
+    {
+      "ref": "4281543",
+      "prompt_idx": "1",
+      "cond": "noipa",
+      "cos": 0.6351021528244019
+    },
+    {
+      "ref": "4286287",
+      "prompt_idx": "0",
+      "cond": "ipa",
+      "cos": 0.6345530152320862
+    },
+    {
+      "ref": "4286287",
+      "prompt_idx": "1",
+      "cond": "ipa",
+      "cos": 0.5345958471298218
+    },
+    {
+      "ref": "4286287",
+      "prompt_idx": "0",
+      "cond": "noipa",
+      "cos": 0.6287435293197632
+    },
+    {
+      "ref": "4286287",
+      "prompt_idx": "1",
+      "cond": "noipa",
+      "cos": 0.6082480549812317
+    }
+  ],
+  "delta": -0.02333112061023712,
+  "note": "refpair images excluded; whole-image SigLIP cosine"
+}
