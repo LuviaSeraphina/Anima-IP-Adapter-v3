@@ -1,0 +1,14 @@
+# data & weights (too large for git)
+data/
+models/
+vlm/
+siglip2/
+venv/
+.hf/
+out/*.safetensors
+out/*/ipa_step*.safetensors
+logs/
+*.tar
+*.tar.gz
+__pycache__/
+*.pyc
