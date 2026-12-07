@@ -210,6 +210,9 @@ python scripts/sample_check.py --ipa out/dp2/ipa_step8000.safetensors \
 
 ## 与上游的差异
 
+> 上游原始文件完整保留在 [`upstream/`](upstream/)（未做任何修改），
+> 修正后的版本在 [`scripts/`](scripts/)，两者的差异见 [`patches/`](patches/)。
+
 1. **3 个 bug 修复**（`docs/ARCHITECTURE_FIXES.md`，`patches/`）：不修则第一步前向就崩。
 2. **路径外置**：上游脚本硬编码 `/data/stardust/anima_ipa`，这里改为 `IPA_*` 环境变量 + 相对默认。
 3. **新增能力**：`--init-ipa` 续训、`--resolution`、`--seed`、`--num-workers`、多卡数据并行。
